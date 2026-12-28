@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1100" viewBox="0 0 1800 1100" role="img" aria-labelledby="title desc">
+<title id="title">Campus Library Search and Reservation HTA</title>
+<desc id="desc">Goal zero decomposes into six main tasks and eighteen actions. Numbered plans explain sequence, retries, conditions, and exits.</desc>
+<rect width="1800" height="1100" fill="#f5f7fb"/>
+<text x="40" y="45" font-family="Arial, sans-serif" font-size="19" fill="#17243a">WEEK 2 / MUHAMMAD DAWOOD / HIERARCHICAL TASK ANALYSIS</text>
+<text x="40" y="88" font-family="Arial, sans-serif" font-size="32" fill="#17243a">Campus Library Book Search &amp; Reservation</text>
+<rect x="400" y="120" width="1000" height="58" rx="9" fill="#dce8fb" stroke="#9aa9bd"/>
+<text x="414" y="149" font-family="Arial, sans-serif" font-size="21" fill="#17243a">0. Find a suitable book and obtain a confirmed reservation for pickup</text>
+<path d="M900 178 L900 205" fill="none" stroke="#70849f" stroke-width="2"/>
+<path d="M170 205 L1630 205" fill="none" stroke="#70849f" stroke-width="2"/>
+<path d="M170 205 L170 230" fill="none" stroke="#70849f" stroke-width="2"/>
+<rect x="40" y="230" width="260" height="58" rx="9" fill="#e5edf8" stroke="#9aa9bd"/>
+<text x="54" y="259" font-family="Arial, sans-serif" font-size="18" fill="#17243a">1. Establish search need</text>
+<path d="M50 288 L50 540" fill="none" stroke="#70849f" stroke-width="2"/>
+<path d="M50 347 L62 347" fill="none" stroke="#70849f" stroke-width="2"/>
+<rect x="62" y="315" width="238" height="72" rx="9" fill="#ffffff" stroke="#9aa9bd"/>
+<text x="76" y="344" font-family="Arial, sans-serif" font-size="16" fill="#17243a">1.1 Identify a topic, title,</text>
+<text x="76" y="368" font-family="Arial, sans-serif" font-size="16" fill="#17243a">author, or identifier</text>
+<path d="M50 437 L62 437" fill="none" stroke="#70849f" stroke-width="2"/>
+<rect x="62" y="405" width="238" height="72" rx="9" fill="#ffffff" stroke="#9aa9bd"/>
+<text x="76" y="434" font-family="Arial, sans-serif" font-size="16" fill="#17243a">1.2 Define edition, format,</text>
+<text x="76" y="458" font-family="Arial, sans-serif" font-size="16" fill="#17243a">and campus constraints</text>
+<path d="M50 527 L62 527" fill="none" stroke="#70849f" stroke-width="2"/>
+<rect x="62" y="495" width="238" height="72" rx="9" fill="#ffffff" stroke="#9aa9bd"/>
+<text x="76" y="524" font-family="Arial, sans-serif" font-size="16" fill="#17243a">1.3 Open the campus</text>
+<text x="76" y="548" font-family="Arial, sans-serif" font-size="16" fill="#17243a">library catalogue</text>
+<rect x="40" y="605" width="260" height="158" rx="9" fill="#eef2f7" stroke="#9aa9bd"/>
+<text x="54" y="634" font-family="Arial, sans-serif" font-size="16" fill="#17243a">Plan 1: 1.1 → optional 1.2</text>
+<text x="54" y="658" font-family="Arial, sans-serif" font-size="16" fill="#17243a">→ 1.3.</text>
+<path d="M462 205 L462 230" fill="none" stroke="#70849f" stroke-width="2"/>
+<rect x="332" y="230" width="260" height="58" rx="9" fill="#e5edf8" stroke="#9aa9bd"/>
+<text x="346" y="259" font-family="Arial, sans-serif" font-size="18" fill="#17243a">2. Search and refine</text>
+<path d="M342 288 L342 540" fill="none" stroke="#70849f" stroke-width="2"/>
+<path d="M342 347 L354 347" fill="none" stroke="#70849f" stroke-width="2"/>
+<rect x="354" y="315" width="238" height="72" rx="9" fill="#ffffff" stroke="#9aa9bd"/>
+<text x="368" y="344" font-family="Arial, sans-serif" font-size="16" fill="#17243a">2.1 Enter a query and</text>
+<text x="368" y="368" font-family="Arial, sans-serif" font-size="16" fill="#17243a">submit the search</text>
+<path d="M342 437 L354 437" fill="none" stroke="#70849f" stroke-width="2"/>
+<rect x="354" y="405" width="238" height="72" rx="9" fill="#ffffff" stroke="#9aa9bd"/>
+<text x="368" y="434" font-family="Arial, sans-serif" font-size="16" fill="#17243a">2.2 Review results</text>
+<text x="368" y="458" font-family="Arial, sans-serif" font-size="16" fill="#17243a">and result count</text>
+<path d="M342 527 L354 527" fill="none" stroke="#70849f" stroke-width="2"/>
+<rect x="354" y="495" width="238" height="72" rx="9" fill="#ffffff" stroke="#9aa9bd"/>
+<text x="368" y="524" font-family="Arial, sans-serif" font-size="16" fill="#17243a">2.3 Revise the query</text>
+<text x="368" y="548" font-family="Arial, sans-serif" font-size="16" fill="#17243a">or change filters</text>
+<rect x="332" y="605" width="260" height="158" rx="9" fill="#eef2f7" stroke="#9aa9bd"/>
+<text x="346" y="634" font-family="Arial, sans-serif" font-size="16" fill="#17243a">Plan 2: 2.1 → 2.2.</text>
+<text x="346" y="658" font-family="Arial, sans-serif" font-size="16" fill="#17243a">If unsuitable, use 2.3 and</text>
+<text x="346" y="682" font-family="Arial, sans-serif" font-size="16" fill="#17243a">repeat search/review.</text>
+<text x="346" y="706" font-family="Arial, sans-serif" font-size="16" fill="#17243a">Exit or seek help if needed.</text>
+<path d="M754 205 L754 230" fill="none" stroke="#70849f" stroke-width="2"/>
+<rect x="624" y="230" width="260" height="58" rx="9" fill="#e5edf8" stroke="#9aa9bd"/>
+<text x="638" y="259" font-family="Arial, sans-serif" font-size="18" fill="#17243a">3. Assess candidate</text>
+<path d="M634 288 L634 540" fill="none" stroke="#70849f" stroke-width="2"/>
+<path d="M634 347 L646 347" fill="none" stroke="#70849f" stroke-width="2"/>
+<rect x="646" y="315" width="238" height="72" rx="9" fill="#ffffff" stroke="#9aa9bd"/>
+<text x="660" y="344" font-family="Arial, sans-serif" font-size="16" fill="#17243a">3.1 Check identity,</text>
+<text x="660" y="368" font-family="Arial, sans-serif" font-size="16" fill="#17243a">edition, and format</text>
+<path d="M634 437 L646 437" fill="none" stroke="#70849f" stroke-width="2"/>
+<rect x="646" y="405" width="238" height="72" rx="9" fill="#ffffff" stroke="#9aa9bd"/>
+<text x="660" y="434" font-family="Arial, sans-serif" font-size="16" fill="#17243a">3.2 Inspect availability,</text>
+<text x="660" y="458" font-family="Arial, sans-serif" font-size="16" fill="#17243a">location, and options</text>
+<path d="M634 527 L646 527" fill="none" stroke="#70849f" stroke-width="2"/>
+<rect x="646" y="495" width="238" height="72" rx="9" fill="#ffffff" stroke="#9aa9bd"/>
+<text x="660" y="524" font-family="Arial, sans-serif" font-size="16" fill="#17243a">3.3 Select a copy or</text>
+<text x="660" y="548" font-family="Arial, sans-serif" font-size="16" fill="#17243a">choose a recovery route</text>
+<rect x="624" y="605" width="260" height="158" rx="9" fill="#eef2f7" stroke="#9aa9bd"/>
+<text x="638" y="634" font-family="Arial, sans-serif" font-size="16" fill="#17243a">Plan 3: 3.1 → 3.2 → 3.3.</text>
+<text x="638" y="658" font-family="Arial, sans-serif" font-size="16" fill="#17243a">Unsuitable: repeat 3 or 2.</text>
+<text x="638" y="682" font-family="Arial, sans-serif" font-size="16" fill="#17243a">Unavailable: alternative,</text>
+<text x="638" y="706" font-family="Arial, sans-serif" font-size="16" fill="#17243a">optional queue, or exit.</text>
+<path d="M1046 205 L1046 230" fill="none" stroke="#70849f" stroke-width="2"/>
+<rect x="916" y="230" width="260" height="58" rx="9" fill="#e5edf8" stroke="#9aa9bd"/>
+<text x="930" y="259" font-family="Arial, sans-serif" font-size="18" fill="#17243a">4. Establish eligibility</text>
+<path d="M926 288 L926 540" fill="none" stroke="#70849f" stroke-width="2"/>
+<path d="M926 347 L938 347" fill="none" stroke="#70849f" stroke-width="2"/>
+<rect x="938" y="315" width="238" height="72" rx="9" fill="#ffffff" stroke="#9aa9bd"/>
+<text x="952" y="344" font-family="Arial, sans-serif" font-size="16" fill="#17243a">4.1 Sign in with campus</text>
+<text x="952" y="368" font-family="Arial, sans-serif" font-size="16" fill="#17243a">credentials if required</text>
+<path d="M926 437 L938 437" fill="none" stroke="#70849f" stroke-width="2"/>
+<rect x="938" y="405" width="238" height="72" rx="9" fill="#ffffff" stroke="#9aa9bd"/>
+<text x="952" y="434" font-family="Arial, sans-serif" font-size="16" fill="#17243a">4.2 Verify the retained</text>
+<text x="952" y="458" font-family="Arial, sans-serif" font-size="16" fill="#17243a">book/copy selection</text>
+<path d="M926 527 L938 527" fill="none" stroke="#70849f" stroke-width="2"/>
+<rect x="938" y="495" width="238" height="72" rx="9" fill="#ffffff" stroke="#9aa9bd"/>
+<text x="952" y="524" font-family="Arial, sans-serif" font-size="16" fill="#17243a">4.3 Check borrowing</text>
+<text x="952" y="548" font-family="Arial, sans-serif" font-size="16" fill="#17243a">eligibility/restrictions</text>
+<rect x="916" y="605" width="260" height="158" rx="9" fill="#eef2f7" stroke="#9aa9bd"/>
+<text x="930" y="634" font-family="Arial, sans-serif" font-size="16" fill="#17243a">Plan 4: optional 4.1,</text>
+<text x="930" y="658" font-family="Arial, sans-serif" font-size="16" fill="#17243a">then 4.2 → 4.3.</text>
+<text x="930" y="682" font-family="Arial, sans-serif" font-size="16" fill="#17243a">Lost selection: return to 3.</text>
+<text x="930" y="706" font-family="Arial, sans-serif" font-size="16" fill="#17243a">Ineligible: resolve or exit.</text>
+<path d="M1338 205 L1338 230" fill="none" stroke="#70849f" stroke-width="2"/>
+<rect x="1208" y="230" width="260" height="58" rx="9" fill="#e5edf8" stroke="#9aa9bd"/>
+<text x="1222" y="259" font-family="Arial, sans-serif" font-size="18" fill="#17243a">5. Review and submit</text>
+<path d="M1218 288 L1218 540" fill="none" stroke="#70849f" stroke-width="2"/>
+<path d="M1218 347 L1230 347" fill="none" stroke="#70849f" stroke-width="2"/>
+<rect x="1230" y="315" width="238" height="72" rx="9" fill="#ffffff" stroke="#9aa9bd"/>
+<text x="1244" y="344" font-family="Arial, sans-serif" font-size="16" fill="#17243a">5.1 Select or confirm</text>
+<text x="1244" y="368" font-family="Arial, sans-serif" font-size="16" fill="#17243a">supported pickup location</text>
+<path d="M1218 437 L1230 437" fill="none" stroke="#70849f" stroke-width="2"/>
+<rect x="1230" y="405" width="238" height="72" rx="9" fill="#ffffff" stroke="#9aa9bd"/>
+<text x="1244" y="434" font-family="Arial, sans-serif" font-size="16" fill="#17243a">5.2 Review book details</text>
+<text x="1244" y="458" font-family="Arial, sans-serif" font-size="16" fill="#17243a">and displayed conditions</text>
+<path d="M1218 527 L1230 527" fill="none" stroke="#70849f" stroke-width="2"/>
+<rect x="1230" y="495" width="238" height="72" rx="9" fill="#ffffff" stroke="#9aa9bd"/>
+<text x="1244" y="524" font-family="Arial, sans-serif" font-size="16" fill="#17243a">5.3 Submit once and</text>
+<text x="1244" y="548" font-family="Arial, sans-serif" font-size="16" fill="#17243a">await a definite response</text>
+<rect x="1208" y="605" width="260" height="158" rx="9" fill="#eef2f7" stroke="#9aa9bd"/>
+<text x="1222" y="634" font-family="Arial, sans-serif" font-size="16" fill="#17243a">Plan 5: 5.1 → 5.2 → 5.3.</text>
+<text x="1222" y="658" font-family="Arial, sans-serif" font-size="16" fill="#17243a">Correct details or cancel.</text>
+<text x="1222" y="682" font-family="Arial, sans-serif" font-size="16" fill="#17243a">Changed conditions: 3/4.</text>
+<text x="1222" y="706" font-family="Arial, sans-serif" font-size="16" fill="#17243a">Uncertain result: check 6.1.</text>
+<path d="M1630 205 L1630 230" fill="none" stroke="#70849f" stroke-width="2"/>
+<rect x="1500" y="230" width="260" height="58" rx="9" fill="#e5edf8" stroke="#9aa9bd"/>
+<text x="1514" y="259" font-family="Arial, sans-serif" font-size="18" fill="#17243a">6. Verify outcome</text>
+<path d="M1510 288 L1510 540" fill="none" stroke="#70849f" stroke-width="2"/>
+<path d="M1510 347 L1522 347" fill="none" stroke="#70849f" stroke-width="2"/>
+<rect x="1522" y="315" width="238" height="72" rx="9" fill="#ffffff" stroke="#9aa9bd"/>
+<text x="1536" y="344" font-family="Arial, sans-serif" font-size="16" fill="#17243a">6.1 Check confirmation</text>
+<text x="1536" y="368" font-family="Arial, sans-serif" font-size="16" fill="#17243a">or history for status</text>
+<path d="M1510 437 L1522 437" fill="none" stroke="#70849f" stroke-width="2"/>
+<rect x="1522" y="405" width="238" height="72" rx="9" fill="#ffffff" stroke="#9aa9bd"/>
+<text x="1536" y="434" font-family="Arial, sans-serif" font-size="16" fill="#17243a">6.2 Verify reference,</text>
+<text x="1536" y="458" font-family="Arial, sans-serif" font-size="16" fill="#17243a">book, and pickup location</text>
+<path d="M1510 527 L1522 527" fill="none" stroke="#70849f" stroke-width="2"/>
+<rect x="1522" y="495" width="238" height="72" rx="9" fill="#ffffff" stroke="#9aa9bd"/>
+<text x="1536" y="524" font-family="Arial, sans-serif" font-size="16" fill="#17243a">6.3 Retain instructions</text>
+<text x="1536" y="548" font-family="Arial, sans-serif" font-size="16" fill="#17243a">and supplied deadline</text>
+<rect x="1500" y="605" width="260" height="158" rx="9" fill="#eef2f7" stroke="#9aa9bd"/>
+<text x="1514" y="634" font-family="Arial, sans-serif" font-size="16" fill="#17243a">Plan 6: check 6.1 first.</text>
+<text x="1514" y="658" font-family="Arial, sans-serif" font-size="16" fill="#17243a">Confirmed: 6.2 → 6.3.</text>
+<text x="1514" y="682" font-family="Arial, sans-serif" font-size="16" fill="#17243a">Pending: follow guidance.</text>
+<text x="1514" y="706" font-family="Arial, sans-serif" font-size="16" fill="#17243a">Unknown: seek support.</text>
+<rect x="40" y="800" width="1720" height="106" rx="9" fill="#dce8fb" stroke="#9aa9bd"/>
+<text x="54" y="829" font-family="Arial, sans-serif" font-size="19" fill="#17243a">Plan 0: Perform 1 → 2 → 3 → 4 → 5 → 6. Repeat 2–3 until a suitable candidate is found or the user exits.</text>
+<text x="54" y="856" font-family="Arial, sans-serif" font-size="19" fill="#17243a">Sign in only when needed; always check eligibility. Confirmed reservation is the goal; physical collection occurs later.</text>
+<text x="54" y="883" font-family="Arial, sans-serif" font-size="19" fill="#17243a">If unavailable, consider an alternative or an offered hold queue. A queue entry does not confirm pickup.</text>
+<text x="40" y="945" font-family="Arial, sans-serif" font-size="18" fill="#17243a">Reading the diagram: connecting lines show decomposition, not automatic navigation. Plans define execution order.</text>
+<text x="40" y="971" font-family="Arial, sans-serif" font-size="18" fill="#17243a">Model assumptions: public catalogue search; campus login for reservation; policy-dependent eligibility and pickup options.</text>
+<text x="40" y="997" font-family="Arial, sans-serif" font-size="18" fill="#17243a">Scope: proposed physical-book service. No verified campus policies or participant-test results. See report for full recovery paths.</text>
+<text x="40" y="1060" font-family="Arial, sans-serif" font-size="16" fill="#17243a">Task IDs match task-analysis-report.md and hta-diagram.mmd.</text>
+</svg>
